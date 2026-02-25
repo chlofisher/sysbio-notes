@@ -1,9 +1,11 @@
 ---
 title: Support Vector Machines
 tags:
-    - machine-learning
-    - supervised-learning
-    - linear-algebra
+  - machine-learning
+  - supervised-learning
+  - linear-algebra
+  - MAN
+date: "2026-02-13"
 ---
 
 ## Hard Margin SVM

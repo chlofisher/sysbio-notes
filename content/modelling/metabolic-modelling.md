@@ -1,7 +1,8 @@
 ---
 title: Metabolic Modelling
 tags:
-    - metabolism
-    - modelling
+  - metabolism
+  - modelling
+  - MIB
 ---
 

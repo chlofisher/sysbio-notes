@@ -1,7 +1,9 @@
 ---
 title: Loss Functions
 tags:
-    - machine-learning
+  - machine-learning
+  - MAN
+date: "2026-02-17"
 ---
 
 A loss function is a function, $\cal{L}(\hat{y}, y)$ which maps a prediction, $\hat{y}$ and a corresponding true value, $y$, to a positive number, where lower indicates that the prediction was more accurate. Minimising this loss function is the goal of training a machine learning model.

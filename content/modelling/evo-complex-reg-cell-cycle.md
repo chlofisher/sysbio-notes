@@ -1,9 +1,11 @@
 ---
 title: The Evolution of Complex Regulation of Cell-Cycle-Control
 tags:
-    - modelling
-    - evolution
-    - networks
+  - modelling
+  - evolution
+  - networks
+  - paper
+  - MIB
 ---
 
 von der Dunk et al. set out to determine the relationship between genome size, regulatory network complexity and fitness over varying conditions of nutrient abundance. 

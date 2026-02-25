@@ -1,10 +1,11 @@
 ---
 title: Flux Balance Analysis
-tags: 
-    - metabolism
-    - modelling
-    - linear-algebra
-    - ode
+tags:
+  - metabolism
+  - modelling
+  - linear-algebra
+  - ode
+  - MIB
 ---
 Flux balance analysis (FBA) is a linear, steady state mathematical model of the flow of metabolites through a metabolic network. Modelling metabolic networks using mass-action kinetics ODE models is intractable for systems consisting of more than a few reactions. FBA simplifies these calculations by assuming that the system is at steady state. Using FBA, we can calculate the steady state solution to a metabolic system which optimises a linear objective.
 

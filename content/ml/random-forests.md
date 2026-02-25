@@ -1,8 +1,10 @@
 ---
 title: Random Forests
 tags:
-    - machine-learning
-    - supervised-learning
+  - machine-learning
+  - supervised-learning
+  - MAN
+date: "2026-02-17"
 ---
 
 ## Decision Trees
